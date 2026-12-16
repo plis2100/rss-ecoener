@@ -5,8 +5,33 @@
     <link>https://www.ecoener.es/noticias</link>
     <description>Últimas noticias corporativas, financieras y de proyectos de Ecoener</description>
     <language>es</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:15:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:15:10 +0000</lastBuildDate>
     <ns0:link href="https://www.ecoener.es/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ecoener, reconocida por CDP entre las empresas líderes mundiales en acción climática</title>
+      <link>https://www.ecoener.es/noticias/ecoener-reconocida-por-cdp-entre-las-empresas-lideres-mundiales-en-accion-climatica</link>
+      <description>Ecoener, reconocida por CDP entre las empresas líderes mundiales en acción climática</description>
+      <guid isPermaLink="true">https://www.ecoener.es/noticias/ecoener-reconocida-por-cdp-entre-las-empresas-lideres-mundiales-en-accion-climatica</guid>
+      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/f1091b1087f42277a57805d8537b2fc2.jpg" medium="image" />
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ecoener impulsa su crecimiento en Panamá con el apoyo de las Instituciones de Financiación al Desarrollo de Países Bajos y Canadá</title>
+      <link>https://www.ecoener.es/noticias/ecoener-impulsa-su-crecimiento-en-panama-con-el-apoyo-de-las-instituciones-de-financiacion-al-desarrollo-de-paises-bajos-y-canada-1</link>
+      <description>Ecoener impulsa su crecimiento en Panamá con el apoyo de las Instituciones de Financiación al Desarrollo de Países Bajos y Canadá</description>
+      <guid isPermaLink="true">https://www.ecoener.es/noticias/ecoener-impulsa-su-crecimiento-en-panama-con-el-apoyo-de-las-instituciones-de-financiacion-al-desarrollo-de-paises-bajos-y-canada-1</guid>
+      <category>FINANCIACIÓN</category>
+      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/7a677a2da363170a9c73dad9d28cd2d1.JPG" medium="image" />
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>'O Belén máis rural', protagonista de la Navidad de Santiago de Compostela gracias a CLUN y Ecoener</title>
+      <link>https://www.ecoener.es/noticias/o-belen-mais-rural-protagonista-de-la-navidad-de-santiago-de-compostela-gracias-a-clun-y-ecoener</link>
+      <description>'O Belén máis rural', protagonista de la Navidad de Santiago de Compostela gracias a CLUN y Ecoener</description>
+      <guid isPermaLink="true">https://www.ecoener.es/noticias/o-belen-mais-rural-protagonista-de-la-navidad-de-santiago-de-compostela-gracias-a-clun-y-ecoener</guid>
+      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/1a07378e3b6674588208b3102f5c49d9.jpg" medium="image" />
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Ecoener celebra el hito de 1GW en activos</title>
       <link>https://www.ecoener.es/noticias/ecoener-celebra-el-hito-de-1-gw-en-activos</link>
@@ -50,32 +75,6 @@
       <category>CORPORATIVO</category>
       <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/f3f1067d3c51196c4c637aaaba8c6f44.jpg" medium="image" />
       <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ecoener, entre las empresas energéticas con mejor reputación en España</title>
-      <link>https://www.ecoener.es/noticias/ecoener-entre-las-empresas-energeticas-con-mejor-reputacion-en-espana</link>
-      <description>Ecoener, entre las empresas energéticas con mejor reputación en España</description>
-      <guid isPermaLink="true">https://www.ecoener.es/noticias/ecoener-entre-las-empresas-energeticas-con-mejor-reputacion-en-espana</guid>
-      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/8a1d7facd490c774d54a2cd5cbc6ad4d.jpg" medium="image" />
-      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Luis de Valdivia: "Iniciamos una nueva fase centrada en el crecimiento, la rentabilidad y la generación de caja"</title>
-      <link>https://www.ecoener.es/noticias/luis-de-valdivia-iniciamos-una-nueva-fase-centrada-en-el-crecimiento-la-rentabilidad-y-la-generacion-de-caja</link>
-      <description>Luis de Valdivia: "Iniciamos una nueva fase centrada en el crecimiento, la rentabilidad y la generación de caja"</description>
-      <guid isPermaLink="true">https://www.ecoener.es/noticias/luis-de-valdivia-iniciamos-una-nueva-fase-centrada-en-el-crecimiento-la-rentabilidad-y-la-generacion-de-caja</guid>
-      <category>NEGOCIO</category>
-      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/3c4f02f6079dcad9cfccef95fb31574f.jpg" medium="image" />
-      <pubDate>Fri, 19 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ecoener se une a Ecoembes para combatir la "Basulareza" y promueve una acción pionera en República Dominicana</title>
-      <link>https://www.ecoener.es/noticias/ecoener-se-une-a-ecoembes-para-combatir-la-basulareza-y-promueve-una-accion-pionera-en-republica-dominicana</link>
-      <description>Ecoener se une a Ecoembes para combatir la "Basulareza" y promueve una acción pionera en República Dominicana</description>
-      <guid isPermaLink="true">https://www.ecoener.es/noticias/ecoener-se-une-a-ecoembes-para-combatir-la-basulareza-y-promueve-una-accion-pionera-en-republica-dominicana</guid>
-      <category>ESG</category>
-      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/72e83b91f7bbeb7cbea27fb3709e4461.jpg" medium="image" />
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
