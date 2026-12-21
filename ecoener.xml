@@ -5,8 +5,16 @@
     <link>https://www.ecoener.es/noticias</link>
     <description>Últimas noticias corporativas, financieras y de proyectos de Ecoener</description>
     <language>es</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:32:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:26:46 +0000</lastBuildDate>
     <ns0:link href="https://www.ecoener.es/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>«¡Qué bonitos tiene los matos!», la satisfacción de los vecinos de Salinas del Matorral con la actuación de Ecoener</title>
+      <link>https://www.ecoener.es/noticias/que-bonitos-tiene-los-matos-la-satisfaccion-de-los-vecinos-de-salinas-del-matorral-con-la-actuacion-de-ecoener</link>
+      <description>«¡Qué bonitos tiene los matos!», la satisfacción de los vecinos de Salinas del Matorral con la actuación de Ecoener</description>
+      <guid isPermaLink="true">https://www.ecoener.es/noticias/que-bonitos-tiene-los-matos-la-satisfaccion-de-los-vecinos-de-salinas-del-matorral-con-la-actuacion-de-ecoener</guid>
+      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/d2ebc82839e07b7960c5364671ee2f3a.jpg" medium="image" />
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Ecoener, reconocida por CDP entre las empresas líderes mundiales en acción climática</title>
       <link>https://www.ecoener.es/noticias/ecoener-reconocida-por-cdp-entre-las-empresas-lideres-mundiales-en-accion-climatica</link>
@@ -66,15 +74,6 @@
       <guid isPermaLink="true">https://www.ecoener.es/noticias/ecoener-refuerza-su-estructura-financiera-con-una-operacion-pionera-en-el-marf</guid>
       <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/a66dbdff365a7372e05bb475a269d5bb.jpg" medium="image" />
       <pubDate>Wed, 29 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Luis de Valdivia, reconocido como empresario gallego del año en los premios AEGAMA</title>
-      <link>https://www.ecoener.es/noticias/luis-de-valdivia-reconocido-como-empresario-gallego-del-ano-en-los-premios-aegama</link>
-      <description>Luis de Valdivia, reconocido como empresario gallego del año en los premios AEGAMA</description>
-      <guid isPermaLink="true">https://www.ecoener.es/noticias/luis-de-valdivia-reconocido-como-empresario-gallego-del-ano-en-los-premios-aegama</guid>
-      <category>CORPORATIVO</category>
-      <ns1:content url="https://ecoener-cms-uploads.fra1.digitaloceanspaces.com/prod/f3f1067d3c51196c4c637aaaba8c6f44.jpg" medium="image" />
-      <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
